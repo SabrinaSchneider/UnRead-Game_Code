@@ -1,0 +1,47 @@
+.footer {
+  width: 100%;
+  background-color: #003049;
+  color: white;
+  padding: 1.25rem 0;
+  display: flex;
+  justify-content: center;
+  border-top: 0.125rem solid #444;
+  overflow-x: hidden;
+}
+
+.footer-container {
+  width: 90%;
+  max-width: 75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 12.5rem;
+}
+
+.footer-section h3,
+.footer-section p {
+  margin: 0.5rem 0;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+  }
+
+  .footer-section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+}

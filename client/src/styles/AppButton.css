@@ -1,0 +1,74 @@
+.app {
+  background-color: #669bbc;
+  border-radius: 15px;
+  padding: 0px;
+  text-align: center;
+  transition: transform 0.3s;
+  width: 18vw;
+  max-width: 70px;
+  min-width: 50px;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.app:hover {
+  transform: scale(1.2);
+}
+
+.appButton {
+  background-color: transparent;
+  padding: 0.5em 1em;
+  font-size: 1rem;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: font-size 0.3s ease, padding 0.3s ease;
+}
+
+button:hover {
+  background-color: transparent;
+}
+
+.notification {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 20px;
+  height: 20px;
+  background-color: #c1121f;
+  border-radius: 50%;
+  display: inline-block;
+  transform: translate(50%, -50%);
+  pointer-events: none;
+  box-sizing: border-box;
+  transition: width 0.3s ease, height 0.3s ease;
+}
+
+@media (max-width: 400px), (max-height: 650px) {
+  .app {
+    width: 22vw;
+    max-width: 60px;
+    min-width: 45px;
+  }
+}
+
+@media (min-width: 401px) and (max-width: 700px),
+  (min-height: 651px) and (max-height: 800px) {
+  .app {
+    width: 18vw;
+    max-width: 70px;
+    min-width: 50px;
+  }
+}
+
+@media (min-width: 701px) and (min-height: 801px) {
+  .app {
+    width: 70px;
+    height: 70px;
+  }
+}

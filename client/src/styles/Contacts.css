@@ -1,0 +1,213 @@
+/* Container für die gesamte App */
+.contacts-container {
+  width: 100%;
+  height: 100%;
+  background-color: #fdf0d5;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+/* Header */
+.contacts-header {
+  padding: 10px 15px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: #003049;
+  border-bottom: 2px solid #ccc;
+  background-color: #eaeaea;
+  position: relative;
+}
+
+/* Hinzufügen-Button rechts oben */
+.add-contact-icon {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  cursor: pointer;
+  color: #003049;
+}
+
+/* Suchleiste */
+.search-bar {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  background-color: white;
+  border-radius: 10px;
+  margin: 10px 15px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.search-bar .search-icon {
+  color: #003049;
+  width: 25px;
+  height: 25px;
+  margin-right: 10px;
+}
+
+.search-bar .search-input {
+  flex-grow: 1;
+  font-size: 16px;
+  color: #666;
+  background-color: transparent;
+  border: none;
+  outline: none;
+}
+
+/* Kontaktliste */
+.contact-list {
+  flex-grow: 1;
+  overflow-y: auto;
+  margin: 0;
+  padding: 10px 15px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Kontakt-Item */
+.contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 15px;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+.contact-item:hover {
+  background-color: #f9f9f9;
+}
+
+/* Icon und Name */
+.contact-left {
+  display: flex;
+  align-items: center;
+}
+
+.contact-icon img {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+.contact-name {
+  font-size: 18px;
+  color: #003049;
+  font-weight: bold;
+}
+
+/* Info-Icon */
+.contact-info {
+  font-size: 20px;
+  color: #888;
+}
+
+/* Default Text, falls keine Kontakte vorhanden */
+.no-contacts {
+  font-size: 18px;
+  color: #999;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Responsive Anpassungen */
+
+@media (max-width: 768px) {
+  .contacts-header {
+    font-size: 18px;
+    padding: 8px 12px;
+  }
+  .add-contact-icon {
+    right: 8px;
+    top: 8px;
+    font-size: 22px; /* falls Icon Schriftgröße */
+  }
+  .search-bar {
+    padding: 8px 12px;
+    margin: 8px 12px;
+  }
+  .search-bar .search-icon {
+    width: 22px;
+    height: 22px;
+    margin-right: 8px;
+  }
+  .search-bar .search-input {
+    font-size: 14px;
+  }
+  .contact-list {
+    padding: 8px 12px;
+    gap: 8px;
+  }
+  .contact-item {
+    padding: 8px 12px;
+  }
+  .contact-icon img {
+    width: 35px;
+    height: 35px;
+    margin-right: 8px;
+  }
+  .contact-name {
+    font-size: 16px;
+  }
+  .contact-info {
+    font-size: 18px;
+  }
+  .no-contacts {
+    font-size: 16px;
+    margin-top: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contacts-header {
+    font-size: 16px;
+    padding: 6px 10px;
+  }
+  .add-contact-icon {
+    right: 6px;
+    top: 6px;
+    font-size: 20px;
+  }
+  .search-bar {
+    padding: 6px 10px;
+    margin: 6px 10px;
+  }
+  .search-bar .search-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 6px;
+  }
+  .search-bar .search-input {
+    font-size: 13px;
+  }
+  .contact-list {
+    padding: 6px 10px;
+    gap: 6px;
+  }
+  .contact-item {
+    padding: 6px 10px;
+  }
+  .contact-icon img {
+    width: 30px;
+    height: 30px;
+    margin-right: 6px;
+  }
+  .contact-name {
+    font-size: 14px;
+  }
+  .contact-info {
+    font-size: 16px;
+  }
+  .no-contacts {
+    font-size: 14px;
+    margin-top: 10px;
+  }
+}
